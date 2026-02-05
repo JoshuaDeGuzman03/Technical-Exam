@@ -25,10 +25,6 @@ This service supports payment checkout creation and payment status retrieval, in
 
 ---
 
-## 📦 API Endpoints
-
----
-
 ## 1️⃣ Create Checkout
 
 **POST** `/checkout`
@@ -88,7 +84,10 @@ curl -i http://localhost:8080/api/payments/status/abc123
 {
   "error": "Invalid paymentId. Expected UUID format."
 }
+<img width="1876" height="232" alt="Screenshot 2026-02-05 181048" src="https://github.com/user-attachments/assets/4e510989-b8ac-472e-81e6-c4628429537e" />
+
+<img width="1508" height="141" alt="Screenshot 2026-02-05 181111" src="https://github.com/user-attachments/assets/c76132d2-4ee6-4242-8234-55f95583f568" />
 
 <img width="1161" height="138" alt="Screenshot 2026-02-05 181133" src="https://github.com/user-attachments/assets/af964a44-f322-4a33-b1c4-61993a532e3f" />
-<img width="1508" height="141" alt="Screenshot 2026-02-05 181111" src="https://github.com/user-attachments/assets/c76132d2-4ee6-4242-8234-55f95583f568" />
-<img width="1876" height="232" alt="Screenshot 2026-02-05 181048" src="https://github.com/user-attachments/assets/4e510989-b8ac-472e-81e6-c4628429537e" />
+
+
